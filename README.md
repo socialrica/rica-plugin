@@ -4,12 +4,12 @@ Este repositório traz o plugin **Rica**, para quem usa a [Rica](https://rica.co
 
 O [README do pacote](plugins/rica) descreve o acesso aos dados e traz exemplos para usar na conversa.
 
-Planejadores financeiros têm um plugin próprio, a [Rica Pro](https://github.com/felipebzreis/rica-pro-plugin).
+Planejadores financeiros têm um plugin próprio, a [Rica Pro](https://github.com/socialrica/rica-pro-plugin).
 
 ## Instalar no Claude Code
 
 ```text
-/plugin marketplace add https://github.com/felipebzreis/rica-plugin.git
+/plugin marketplace add https://github.com/socialrica/rica-plugin.git
 ```
 
 Depois, num segundo comando:
@@ -23,7 +23,7 @@ Na primeira consulta, o Claude Code abre o login da Rica no navegador.
 ## Instalar no Codex
 
 ```bash
-codex plugin marketplace add https://github.com/felipebzreis/rica-plugin.git
+codex plugin marketplace add https://github.com/socialrica/rica-plugin.git
 ```
 
 Depois, instale o plugin e entre com a sua conta da Rica:

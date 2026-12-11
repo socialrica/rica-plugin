@@ -9,7 +9,7 @@
   },
   "homepage": "https://base.rica.com.br/plataforma/mcp",
   "privacyPolicyUrl": "https://socialrica.com.br/politicadeprivacidade",
-  "repository": "https://github.com/felipebzreis/rica-plugin",
+  "repository": "https://github.com/socialrica/rica-plugin",
   "license": "MIT",
   "keywords": [
     "rica",

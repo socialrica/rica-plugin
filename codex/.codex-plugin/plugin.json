@@ -8,7 +8,7 @@
     "url": "https://rica.com.br"
   },
   "homepage": "https://base.rica.com.br/plataforma/mcp",
-  "repository": "https://github.com/felipebzreis/rica-plugin",
+  "repository": "https://github.com/socialrica/rica-plugin",
   "license": "MIT",
   "keywords": [
     "rica",
