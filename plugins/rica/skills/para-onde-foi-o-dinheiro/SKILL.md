@@ -13,7 +13,7 @@ Combine o período antes de buscar (este mês, o mês passado, os últimos três
 
 ## 2. Lançamentos
 
-- `listar-lancamentos-rica` com `dados.de`, `dados.ate` e, se precisar, `limite` (até 2000). Filtre por `pessoaId`, `contaId` ou `categoriaId` quando a pergunta for específica.
+- Em `listar-lancamentos-rica`, informe `de` e `ate` dentro de `dados`. Se precisar, use `limite` (até 2000). Filtre por `pessoaId`, `contaId` ou `categoriaId` quando a pergunta for específica.
 - `listar-categorias-rica` e `listar-caixas-rica` para dar nome ao que veio nos lançamentos.
 - Some por categoria e por mês pelo `tipo` de cada lançamento: `ENTRADA` é dinheiro que chegou; `SAIDA` é gasto; `INVESTIMENTO` e `PROVISAO` são dinheiro guardado. `CIRCULAR` (transferência entre contas próprias, pagamento de fatura, resgate) e `EXCLUIDO` não entram na conta. Use `valorContabilCaixa` para somar.
 
@@ -29,10 +29,10 @@ Combine o período antes de buscar (este mês, o mês passado, os últimos três
 
 ## Entrega
 
-Comece pela resposta em uma frase (ex.: "Em outubro saíram R$ 7.840,00, R$ 620,00 a mais que em setembro"). Depois:
+Comece pela resposta em uma frase que informe o total de saídas e a diferença em relação ao período anterior. Depois:
 
 1. os maiores gastos por categoria, com valores e comparação com o período anterior;
 2. o que chamou atenção, sempre ligado a um dado;
 3. opções de organização na Rica, como criar uma caixa ou revisar uma categoria, quando forem pertinentes à pergunta. A pessoa escolhe se quer fazer alguma alteração e define os valores de suas metas.
 
-Valores em reais com duas casas (R$ 1.234,56). Se faltar dado (conta sem conexão, lançamentos sem categoria), diga o que falta em vez de estimar.
+Formate os valores em reais, no padrão brasileiro, com duas casas decimais. Se faltar dado (conta sem conexão, lançamentos sem categoria), diga o que falta em vez de estimar.

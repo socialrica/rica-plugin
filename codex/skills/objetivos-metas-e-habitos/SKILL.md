@@ -23,7 +23,7 @@ Conduza como conversa, uma pergunta por vez: o que a pessoa quer, até quando, q
 Mostre a cadeia inteira antes de gravar:
 
 1. `criar-objetivo-rica`: nome e pessoas. `financeiro` é definido aqui e não muda depois;
-2. `criar-realizacao-objetivo-rica`: o resultado (ex.: juntar R$ 12.000,00 até dezembro) e o processo (ex.: guardar R$ 1.000,00 por mês; ou treinar 3 vezes por semana);
+2. `criar-realizacao-objetivo-rica`: o resultado (por exemplo, juntar doze mil reais até dezembro) e o processo (guardar mil reais por mês ou treinar 3 vezes por semana);
 3. `criar-meta-rica`: financeira com processo, nome, valor, caixas e projetos (`projetosIds: []` vale para todos); hábito com processo, nome e vezes por ciclo.
 
 Para metas financeiras, use `listar-lancamentos-rica` para comparar o valor escolhido pela pessoa com a diferença entre as entradas e as saídas registradas em cada um dos últimos meses. Mostre os valores lado a lado e confirme com a pessoa o valor que ela quer cadastrar.

@@ -5,7 +5,7 @@ description: Conecta a Rica, confere a conta e resolve erros de login, plano ou 
 
 # Primeiros passos com a Rica
 
-A Rica organiza as finanças da pessoa e da família: contas, cartões, lançamentos, categorias, caixas, objetivos, metas, hábitos e patrimônio. O login é feito numa página da Rica (`entrar.rica.com.br`). A senha nunca passa pela conversa.
+A Rica organiza as finanças da pessoa e da família: contas, cartões, lançamentos, categorias, caixas, objetivos, metas, hábitos e patrimônio. A autenticação acontece na página oficial da Rica aberta pelo aplicativo. Nunca peça senha ou código de autenticação na conversa.
 
 ## Conferir a conexão
 
@@ -19,8 +19,8 @@ A Rica organiza as finanças da pessoa e da família: contas, cartões, lançame
 Sem `minha-sessao-rica` disponível, a conexão ainda não foi autorizada. Os dados da Rica só vêm pelo conector: não abra a Rica no navegador nem tente ler as telas para responder.
 
 - **Claude ou ChatGPT (web, desktop e celular):** em Conectores ou Aplicativos, conecte a Rica e entre com a conta da Rica.
-- **Claude Code:** a autorização abre pelo próprio conector na primeira chamada. Se não abrir, peça para rodar `/mcp`, escolher `rica` e autenticar.
-- **Codex:** peça para rodar no terminal `codex mcp login rica`, entrar com a conta da Rica e abrir uma sessão nova. Se você puder rodar comandos, ofereça rodar por ela.
+- **Claude Code:** a autorização abre pelo próprio conector na primeira chamada. Se não abrir, oriente a pessoa a escolher a Rica no painel de conexões MCP e entrar.
+- **Codex:** oriente a pessoa a conectar a Rica seguindo a seção de instalação no Codex da documentação do projeto, entrar com a conta da Rica e abrir uma sessão nova.
 
 Depois do login, chame `minha-sessao-rica` de novo.
 
@@ -36,12 +36,10 @@ Depois do login, chame `minha-sessao-rica` de novo.
 
 | Mensagem | O que dizer |
 | --- | --- |
-| "Voce ainda nao tem um PlanoAssinante ativo na Rica…" | A conta não tem plano ativo. Assine ou regularize em rica.com.br e tente de novo. |
+| "Voce ainda nao tem um PlanoAssinante ativo na Rica…" | A conta não tem plano ativo. Oriente a pessoa a regularizar a assinatura na Rica e tentar de novo. |
 | "Escopo insuficiente para executar …" | A conexão foi autorizada só para consulta. Desconecte a Rica e conecte de novo, aceitando consulta e alteração. |
 | "A tool destrutiva … exige confirmar=true." | A ação pede confirmação. Mostre o que será feito e espere o sim. |
 | "… nao pertence a estrutura autenticada." ou "nao encontrado" | O item não está nesta conta. Liste de novo e escolha da lista. |
-| Outras mensagens da Rica | Mostre a mensagem como veio: ela já é a frase para a pessoa. Se repetir, indique o suporte pelo WhatsApp da Rica (https://wa.me/5521936194570). |
+| Outras mensagens da Rica | Mostre a mensagem como veio. Se repetir, indique o WhatsApp oficial disponível na área de ajuda da Rica. |
 
 Pelo conector não dá para fazer PIX, pagamentos, compras ou vendas de investimentos, nem enviar mensagens. Lembretes gerais e resumos por e-mail ficam na conversa da Rica no WhatsApp.
-
-Documentação completa: https://base.rica.com.br/plataforma/mcp

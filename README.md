@@ -2,7 +2,7 @@
 
 Este repositório traz o plugin **Rica**, para quem usa a [Rica](https://rica.com.br) para organizar as próprias finanças e as da família. O mesmo plugin funciona no Claude Code, no Codex, no Claude e no ChatGPT: o conector e as skills são os mesmos, e só os manifestos mudam.
 
-O plugin está em [`plugins/rica`](plugins/rica). Lá estão a descrição completa, o que ele acessa e os links de documentação, suporte, privacidade e termos.
+O [README do pacote](plugins/rica) descreve o acesso aos dados e traz exemplos para usar na conversa.
 
 Planejadores financeiros têm um plugin próprio, a [Rica Pro](https://github.com/felipebzreis/rica-pro-plugin).
 
@@ -37,6 +37,15 @@ codex mcp login rica
 ```
 
 O segundo comando abre o login da Rica no navegador. Feito o login, abra uma sessão nova do Codex.
+
+## Conector e documentação
+
+O conector personalizado usa o [servidor MCP da Rica](https://mcp.rica.com.br/mcp). A página de login da Rica é aberta pelo aplicativo na autorização.
+
+- [Documentação do conector](https://base.rica.com.br/plataforma/mcp)
+- [Suporte da Rica](https://base.rica.com.br/ajuda)
+- [Política de privacidade](https://socialrica.com.br/politicadeprivacidade)
+- [Termos de uso](https://socialrica.com.br/termosdeuso)
 
 ## Estrutura
 

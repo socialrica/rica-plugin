@@ -12,7 +12,7 @@ Precisa da permissão de alteração (`planejamento:write`).
 1. Encontre a conta com `listar-contas-rica` (ou `listar-cartoes-rica` para compra no cartão). A conta define a pessoa e o projeto. Se houver mais de uma parecida, pergunte.
 2. Confira a categoria com `listar-categorias-rica`. Ela precisa existir; se não existir, ofereça criar (veja `categorias-e-caixas`) ou deixe sem categoria para a Rica classificar.
 3. Mostre: conta, pessoa, nome, valor, tipo, data e categoria. Espere o sim.
-4. `criar-lancamento-rica` com `dados.contaId`, `nome`, `valor` (número) e `tipo`. Use `dataCompra` para a data.
+4. Chame `criar-lancamento-rica` com `contaId`, `nome`, `valor` (número), `tipo` e `dataCompra` dentro de `dados`.
 
 Quando a pessoa conta várias compras de uma vez, monte a lista inteira, mostre numa tabela e grave depois de um sim único, uma chamada por lançamento.
 

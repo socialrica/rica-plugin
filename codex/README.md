@@ -1,6 +1,6 @@
 # Rica
 
-Plugin oficial da [Rica](https://rica.com.br) para quem organiza as próprias finanças e as da família. Com ele, o Claude, o Claude Code, o ChatGPT e o Codex conversam com a sua conta da Rica: mostram para onde foi o dinheiro, registram e corrigem gastos, conectam seus bancos pelo Open Finance e montam objetivos, metas e hábitos com você.
+O plugin Rica é mantido pela Social Rica para adultos que organizam as próprias finanças e as da família. Consulte para onde foi o dinheiro, registre e corrija gastos, conecte bancos pelo Open Finance e acompanhe objetivos, metas e hábitos na sua conta.
 
 As análises do plugin Rica têm finalidade informativa e não constituem aconselhamento financeiro profissional.
 
@@ -8,7 +8,7 @@ As análises do plugin Rica têm finalidade informativa e não constituem aconse
 
 ## O que vem no plugin
 
-- **Conector Rica**: servidor MCP remoto em `https://mcp.rica.com.br/mcp`, com as consultas e alterações da sua conta.
+- **Conector Rica** com as consultas e alterações da sua conta.
 - **Skills** com os roteiros mais comuns:
   - `primeiros-passos`: conectar, conferir a conta e resolver erros;
   - `para-onde-foi-o-dinheiro`: gastos por categoria e por mês, metas e patrimônio;
@@ -19,54 +19,21 @@ As análises do plugin Rica têm finalidade informativa e não constituem aconse
 
 ## Como o acesso funciona
 
-Na primeira chamada, o aplicativo abre o login da Rica em `entrar.rica.com.br` (OAuth 2.0 com PKCE). A senha não passa pelo Claude nem pelo ChatGPT. São pedidas duas permissões: `planejamento:read`, para consultas, e `planejamento:write`, para alterações. Remoções exigem `confirmar: true`, e as skills mostram os dados antes de qualquer gravação.
+Selecione Rica nas conexões do aplicativo e entre na página de autenticação da Rica por OAuth com PKCE. A senha permanece com a Rica. A permissão de consulta permite ler dados da conta. A de alteração permite gravar mudanças depois que a pessoa confere os dados e confirma.
 
 Para cortar o acesso, remova ou desconecte a Rica no aplicativo.
 
 ## O que o plugin envia e recebe
 
-O plugin não roda código na sua máquina. Ele só declara o conector remoto da Rica e as skills (arquivos de texto). Os pedidos vão do aplicativo de IA para `mcp.rica.com.br`, operado pela Social Rica Ltda. As respostas não trazem senhas, tokens de Open Finance nem dados de pagamento. A conexão com o banco é autorizada no próprio banco, por um link da Rica. O conector não faz PIX, pagamentos nem compra ou venda de investimentos. Tudo o que ele devolve fica na conversa e segue as regras do aplicativo de IA que você usa.
+O pacote contém instruções em texto e um conector remoto operado pela Social Rica Ltda. As ferramentas enviam ao conector os dados necessários para cada consulta ou alteração autorizada. As respostas podem trazer nomes de pessoas do planejamento, contas, lançamentos, saldos e metas para a conversa. Senhas, tokens bancários e dados do cartão ficam fora dessas respostas. O aplicativo de IA aplica suas próprias regras à conversa.
 
-## Instalar
+O consentimento de Open Finance é dado no próprio banco. A Rica usa os dados de cadastro para iniciar a autorização na B3. O conector não faz PIX nem compra ou vende investimentos. O relatório Serasa é um serviço pago. A Rica usa o CPF já cadastrado e só solicita o relatório e cobra o cartão salvo depois de mostrar a prévia e receber confirmação explícita.
 
-No Claude Code:
+## Experimente na conversa
 
-```text
-/plugin marketplace add https://github.com/felipebzreis/rica-plugin.git
-```
-
-Depois, num segundo comando:
-
-```text
-/plugin install rica@socialrica
-```
-
-No Codex:
-
-```bash
-codex plugin marketplace add https://github.com/felipebzreis/rica-plugin.git
-```
-
-Depois, instale o plugin e entre com a sua conta da Rica:
-
-```bash
-codex plugin add rica@socialrica
-```
-
-```bash
-codex mcp login rica
-```
-
-O segundo comando abre o login da Rica no navegador. Feito o login, abra uma sessão nova do Codex.
-
-No Claude (web, desktop e celular) e no ChatGPT, procure **Rica** no diretório de conectores e plugins ou adicione o conector personalizado `https://mcp.rica.com.br/mcp`.
-
-## Links
-
-- Documentação: https://base.rica.com.br/plataforma/mcp
-- Suporte: https://base.rica.com.br/ajuda
-- Privacidade: https://socialrica.com.br/politicadeprivacidade
-- Termos de uso: https://socialrica.com.br/termosdeuso
+- Quanto gastei com restaurantes nos últimos três meses?
+- Como estão meus objetivos e metas neste mês?
+- Quero registrar uma despesa de farmácia. Mostre os dados antes de gravar.
 
 ## Licença
 
