@@ -1,9 +1,11 @@
 ---
 name: para-onde-foi-o-dinheiro
-description: Mostra para onde foi o dinheiro num período, compara meses, aponta os maiores gastos e confere caixas, metas e patrimônio na Rica. Use quando a pessoa perguntar quanto gastou, em quê, se o mês fechou no azul, como está o orçamento, o patrimônio ou pedir um raio-x das finanças.
+description: Mostra para onde foi o dinheiro num período, compara meses, aponta os maiores gastos e confere caixas, metas e patrimônio na Rica. Use quando a pessoa perguntar quanto gastou, em quê, se o mês fechou no azul, como está o orçamento, o patrimônio ou pedir um raio-x das finanças. Analyze spending, income, monthly cash flow and net worth.
 ---
 
 # Para onde foi o dinheiro
+
+Responda no idioma da conversa. Use os nomes de categorias e caixas (budget groups) devolvidos pela Rica. Preserve nomes personalizados, IDs, códigos e a moeda de cada valor.
 
 Só consulta. Nada é alterado aqui.
 

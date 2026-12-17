@@ -1,9 +1,11 @@
 ---
 name: registrar-lancamentos
-description: Registra, corrige e remove lançamentos na Rica, incluindo parcelados e recorrentes, e recategoriza gastos, sempre mostrando os dados antes de gravar. Use quando a pessoa contar um gasto ou recebimento, pedir para lançar, corrigir valor, data ou categoria, parcelar, criar uma conta fixa ou apagar um lançamento.
+description: Registra, corrige e remove lançamentos na Rica, incluindo parcelados e recorrentes, e recategoriza gastos, sempre mostrando os dados antes de gravar. Use quando a pessoa contar um gasto ou recebimento, pedir para lançar, corrigir valor, data ou categoria, parcelar, criar uma conta fixa ou apagar um lançamento. Record, correct and remove transactions.
 ---
 
 # Registrar lançamentos
+
+Responda no idioma da conversa. Use os nomes de categorias e caixas (budget groups) devolvidos pela Rica. Preserve nomes personalizados, IDs, códigos e a moeda de cada valor.
 
 Precisa da permissão de alteração (`planejamento:write`).
 

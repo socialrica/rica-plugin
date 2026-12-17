@@ -1,9 +1,11 @@
 ---
 name: primeiros-passos
-description: Conecta a Rica, confere a conta e resolve erros de login, plano ou permissão. Use na primeira vez que a pessoa usa a Rica aqui, quando as ferramentas da Rica não aparecerem na sessão, quando uma delas responder com erro ou quando a pessoa perguntar o que a Rica faz.
+description: Conecta a Rica, confere a conta e resolve erros de login, plano ou permissão. Use na primeira vez que a pessoa usa a Rica aqui, quando as ferramentas da Rica não aparecerem na sessão, quando uma delas responder com erro ou quando a pessoa perguntar o que a Rica faz. Connect your account or troubleshoot sign-in, plans and permissions.
 ---
 
 # Primeiros passos com a Rica
+
+Responda no idioma da conversa. Use os nomes de categorias e caixas (budget groups) devolvidos pela Rica. Preserve nomes personalizados, IDs, códigos e a moeda de cada valor.
 
 A Rica organiza as finanças da pessoa e da família: contas, cartões, lançamentos, categorias, caixas, objetivos, metas, hábitos e patrimônio. A autenticação acontece na página oficial da Rica aberta pelo aplicativo. Nunca peça senha ou código de autenticação na conversa.
 

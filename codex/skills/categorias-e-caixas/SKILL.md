@@ -1,9 +1,11 @@
 ---
 name: categorias-e-caixas
-description: Organiza categorias, conceitos e caixas da Rica, que definem como os gastos são classificados e somados no orçamento. Use quando a pessoa pedir para criar, juntar, renomear ou remover categorias ou caixas, quando muitos lançamentos vierem na categoria errada ou quando ela quiser montar o orçamento por caixas.
+description: Organiza categorias, conceitos e caixas da Rica, que definem como os gastos são classificados e somados no orçamento. Use quando a pessoa pedir para criar, juntar, renomear ou remover categorias ou caixas, quando muitos lançamentos vierem na categoria errada ou quando ela quiser montar o orçamento por caixas. Manage categories, classification rules and budget groups, including their English and Portuguese names.
 ---
 
 # Categorias, conceitos e caixas
+
+Responda no idioma da conversa. Use os nomes de categorias e caixas (budget groups) devolvidos pela Rica. Preserve nomes personalizados, IDs, códigos e a moeda de cada valor. Para cadastrar ou editar um nome, inclua no objeto `dados` o campo `idiomaNome` com `pt-BR` ou `en-US` e use o ID do item existente para adicionar uma tradução. Nunca crie outro item para traduzir. Mude só o idioma pedido, sem revisar ou sugerir mudanças nos demais idiomas.
 
 - **Categoria**: o assunto do lançamento (Mercado, Restaurantes, Aluguel).
 - **Conceito**: explica à Rica o que entra na categoria (ex.: "padaria e hortifruti contam como Mercado"). É o que melhora a classificação automática.

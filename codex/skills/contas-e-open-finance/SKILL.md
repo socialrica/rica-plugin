@@ -1,9 +1,11 @@
 ---
 name: contas-e-open-finance
-description: Organiza pessoas, projetos, contas, cartões e eventos (investimentos, bens, dívidas, heranças) na Rica e gera os links para conectar bancos pelo Open Finance e a B3. Use quando a pessoa quiser conectar o banco, puxar extratos automaticamente, cadastrar uma conta, cartão, investimento, imóvel, veículo ou dívida, incluir alguém da família ou ver as conexões.
+description: Organiza pessoas, projetos, contas, cartões e eventos (investimentos, bens, dívidas, heranças) na Rica e gera os links para conectar bancos pelo Open Finance e a B3. Use quando a pessoa quiser conectar o banco, puxar extratos automaticamente, cadastrar uma conta, cartão, investimento, imóvel, veículo ou dívida, incluir alguém da família ou ver as conexões. Manage bank accounts, credit cards, people, Open Finance and B3 connections.
 ---
 
 # Contas, cartões e Open Finance
+
+Responda no idioma da conversa. Use os nomes de categorias e caixas (budget groups) devolvidos pela Rica. Preserve nomes personalizados, IDs, códigos e a moeda de cada valor.
 
 ## Como a conta é organizada
 

@@ -1,9 +1,11 @@
 ---
 name: objetivos-metas-e-habitos
-description: Monta e acompanha objetivos, metas e hábitos na Rica, financeiros (reserva, viagem, quitar dívida) ou não (treinar, ler, estudar), marca o que a pessoa fez e configura os avisos da meta. Use quando a pessoa falar em sonho, objetivo, reserva, guardar dinheiro, meta mensal, limite de gasto, hábito, "fiz" ou "não fiz", ou quiser saber como está indo.
+description: Monta e acompanha objetivos, metas e hábitos na Rica, financeiros (reserva, viagem, quitar dívida) ou não (treinar, ler, estudar), marca o que a pessoa fez e configura os avisos da meta. Use quando a pessoa falar em sonho, objetivo, reserva, guardar dinheiro, meta mensal, limite de gasto, hábito, "fiz" ou "não fiz", ou quiser saber como está indo. Manage financial objectives, goals and habits.
 ---
 
 # Objetivos, metas e hábitos
+
+Responda no idioma da conversa. Use os nomes de categorias e caixas (budget groups) devolvidos pela Rica. Preserve nomes personalizados, IDs, códigos e a moeda de cada valor.
 
 A Rica segue a cadeia **objetivo → realização (resultado e processo) → meta**. O resultado é aonde a pessoa quer chegar; o processo é o que ela repete; a meta acompanha o processo em ciclos.
 
