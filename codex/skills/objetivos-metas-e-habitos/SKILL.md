@@ -57,3 +57,7 @@ Para remover, diga o que sai junto e espere o sim antes de enviar `confirmar: tr
 | Meta de hábito | as marcações |
 
 Erros de validação voltam com `codigo` e `mensagem`. Corrija o campo indicado e tente de novo.
+
+## Avisos
+
+Mostre o destinatário, o canal, os dias, o horário e a orientação. Os avisos podem gerar mensagens por push, WhatsApp ou e-mail. Espere a resposta explícita da pessoa antes de programar.

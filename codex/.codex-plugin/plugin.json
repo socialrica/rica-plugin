@@ -1,7 +1,7 @@
 {
   "name": "rica",
-  "version": "1.0.6",
-  "description": "Organize as finanças da família na Rica, consulte gastos, registre lançamentos, conecte bancos e acompanhe metas e hábitos. Prepare simulações de agentes para a Central da Rica.",
+  "version": "1.0.7",
+  "description": "Consulte as finanças da família, registre lançamentos e acompanhe metas. Prepare pedidos Serasa para o titular revisar e autorizar o valor na Rica.",
   "author": {
     "name": "Social Rica",
     "email": "contato@socialrica.com.br",
@@ -28,7 +28,7 @@
   "interface": {
     "displayName": "Rica",
     "shortDescription": "Suas finanças organizadas",
-    "longDescription": "Organize as finanças da família. Consulte gastos, registre e corrija lançamentos, conecte bancos pelo Open Finance e acompanhe objetivos, metas e hábitos. Entre pela página da Rica para acessar sua conta. Quando disponível, simule uma rotina sem enviar mensagens nem alterar dados. Para criar, editar ou ativar o agente, confirme o plano na Central da Rica.",
+    "longDescription": "Consulte gastos, conecte bancos e simule agentes. Crie, edite e remova registros do planejamento. As chamadas de alteração gravam na hora. Metas podem programar mensagens. O pedido Serasa fica pendente. Só o titular pode autorizar o valor na sessão autenticada da Rica.",
     "developerName": "Social Rica",
     "category": "Finance",
     "capabilities": [

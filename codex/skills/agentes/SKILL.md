@@ -33,3 +33,5 @@ Apresente a `simulacao` devolvida como exemplo fictício e explique o que depend
 Oriente o titular a abrir Agentes na web ou em uma versão do aplicativo com criação pelo chat. Escolha **Novo agente**, descreva a rotina na conversa e responda às perguntas. Confira pessoas, condições, canal, prazos e ações na nova prévia. Peça ajustes por mensagem. Para confirmar, escreva **Salvar pausado** ou **Salvar e ativar**. Para desistir, escreva **Cancelar**.
 
 Para consultar a atividade, digite **@** na Central e selecione o agente da estrutura. Para editar, abra **Editar com a Rica**, descreva a mudança e confira a nova simulação antes de confirmar. A prévia do plugin não cria um rascunho na Central.
+
+Não programe contratações ou pagamentos. O pedido Serasa fica pendente até o titular revisar o valor e decidir na sessão autenticada da Rica.

@@ -11,7 +11,7 @@
     {
       "name": "rica",
       "source": "./plugins/rica",
-      "description": "Suas finanças na Rica pelo Claude: gastos, lançamentos, contas, Open Finance, objetivos, metas e hábitos.",
+      "description": "Consulte as finanças da família, registre lançamentos e acompanhe metas. Prepare pedidos Serasa para o titular revisar e autorizar o valor na Rica.",
       "category": "productivity"
     }
   ]

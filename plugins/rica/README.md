@@ -20,7 +20,7 @@ As análises do plugin Rica têm finalidade informativa e não constituem aconse
 
 ## Como o acesso funciona
 
-Selecione Rica nas conexões do aplicativo e entre na página de autenticação da Rica por OAuth com PKCE. A senha permanece com a Rica. A permissão de consulta permite ler dados da conta. A de alteração permite gravar mudanças depois que a pessoa confere os dados e confirma.
+Selecione Rica nas conexões do aplicativo e entre na página de autenticação da Rica por OAuth com PKCE. A senha permanece com a Rica. A permissão de consulta permite ler os dados autorizados. A de alteração permite gravar mudanças e preparar pedidos.
 
 Para cortar o acesso, remova ou desconecte a Rica no aplicativo.
 
@@ -28,7 +28,21 @@ Para cortar o acesso, remova ou desconecte a Rica no aplicativo.
 
 O pacote contém instruções em texto e um conector remoto operado pela Social Rica Ltda. As ferramentas enviam ao conector os dados necessários para cada consulta ou alteração autorizada. As respostas podem trazer nomes de pessoas do planejamento, contas, lançamentos, saldos e metas para a conversa. Senhas, tokens bancários e dados do cartão ficam fora dessas respostas. O aplicativo de IA aplica suas próprias regras à conversa.
 
-O consentimento de Open Finance é dado no próprio banco. A Rica usa os dados de cadastro para iniciar a autorização na B3. O conector não faz PIX nem compra ou vende investimentos. O relatório Serasa é um serviço pago. A Rica usa o CPF já cadastrado e só solicita o relatório e cobra o cartão salvo depois de mostrar a prévia e receber confirmação explícita.
+O consentimento de Open Finance é dado no próprio banco. A Rica usa os dados de cadastro para iniciar a autorização na B3. O conector não faz PIX nem compra ou vende investimentos.
+
+## Alterações e mensagens
+
+O conector pode criar, editar e excluir registros do planejamento, como lançamentos, contas, cartões, projetos, investimentos, objetivos, metas, categorias e caixas. A criação de lançamentos pode acionar agentes configurados. Metas podem programar avisos por push, WhatsApp ou e-mail. É possível alterar o nome de usuário e iniciar autorizações de Open Finance e B3.
+
+As chamadas de gravação têm efeito imediato. Mostre o item e as consequências e aguarde o sim explícito da pessoa antes de chamar. Só envie `confirmar=true` depois dessa resposta. A confirmação dessas mudanças ocorre na conversa. O servidor não verifica uma aprovação separada para as exclusões pessoais.
+
+## Relatório Serasa e pagamentos
+
+Com autorização para consultar a pessoa, use as ferramentas de leitura para ver os relatórios já emitidos. Para preparar uma nova consulta paga, mostre quem será consultado e quem paga. Aguarde o pedido explícito do usuário antes de chamar `solicitar-serasa-rica`. A ferramenta grava uma proposta por até 24 horas. Não peça CPF, cartão, senha nem código na conversa. Se faltar CPF, o cadastro é feito na Rica.
+
+O titular da estrutura recebe um aviso na web. Em **Conta › Consumo › Serasa**, ele pode recusar ou revisar o serviço, o beneficiário, o valor, a moeda, o pagador e o cartão. A autorização é dada na sessão autenticada da Rica. Um “sim” na conversa não autoriza pagamento. Depois do pagamento a Rica consulta a Serasa e salva o relatório na estrutura. Vale o limite de uma consulta por CPF a cada 30 dias. Não use o relatório para decidir crédito ou elegibilidade.
+
+Não trate uma proposta como compra concluída. Se as condições mudarem, solicite nova revisão. Nunca aprove por outra pessoa nem use automações para contratar serviços.
 
 ## Agentes
 

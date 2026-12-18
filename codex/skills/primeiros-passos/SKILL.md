@@ -36,7 +36,14 @@ Depois do login, chame `minha-sessao-rica` de novo.
 - Antes de qualquer alteração, mostre o item atual, a mudança e o que mais será afetado. Faça uma mudança por vez.
 - Remoções exigem `confirmar: true`. Envie só depois de um sim explícito.
 - Separe o que é dado da Rica do que é sua interpretação. Não recomende produto financeiro específico.
-- O relatório do Serasa (`solicitar-serasa-rica`) é pago e cobra o cartão salvo na Rica: mostre a prévia com o valor e só confirme depois do sim.
+
+## Relatório Serasa e pagamentos
+
+Com autorização para consultar a pessoa, use as ferramentas de leitura para ver os relatórios já emitidos. Para preparar uma nova consulta paga, mostre quem será consultado e quem paga. Aguarde o pedido explícito do usuário antes de chamar `solicitar-serasa-rica`. A ferramenta grava uma proposta por até 24 horas. Não peça CPF, cartão, senha nem código na conversa. Se faltar CPF, o cadastro é feito na Rica.
+
+O titular da estrutura recebe um aviso na web. Em **Conta › Consumo › Serasa**, ele pode recusar ou revisar o serviço, o beneficiário, o valor, a moeda, o pagador e o cartão. A autorização é dada na sessão autenticada da Rica. Um “sim” na conversa não autoriza pagamento. Depois do pagamento a Rica consulta a Serasa e salva o relatório na estrutura. Vale o limite de uma consulta por CPF a cada 30 dias. Não use o relatório para decidir crédito ou elegibilidade.
+
+Não trate uma proposta como compra concluída. Se as condições mudarem, solicite nova revisão. Nunca aprove por outra pessoa nem use automações para contratar serviços.
 
 ## Erros comuns
 
@@ -48,4 +55,4 @@ Depois do login, chame `minha-sessao-rica` de novo.
 | "… nao pertence a estrutura autenticada." ou "nao encontrado" | O item não está nesta conta. Liste de novo e escolha da lista. |
 | Outras mensagens da Rica | Mostre a mensagem como veio. Se repetir, indique o WhatsApp oficial disponível na área de ajuda da Rica. |
 
-Pelo conector não dá para fazer PIX, pagamentos, compras ou vendas de investimentos, nem enviar mensagens. Lembretes gerais e resumos por e-mail ficam na conversa da Rica no WhatsApp.
+Pelo conector não dá para fazer PIX, pagamentos, compras ou vendas de investimentos, nem enviar mensagens livres. As metas podem programar avisos por push, WhatsApp ou e-mail. Lembretes gerais e resumos por e-mail ficam na conversa da Rica no WhatsApp.
