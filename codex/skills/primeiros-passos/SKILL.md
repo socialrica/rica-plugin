@@ -16,6 +16,10 @@ A Rica organiza as finanças da pessoa e da família: contas, cartões, lançame
 3. Diga em uma frase o que dá para fazer: ver para onde foi o dinheiro, registrar gastos, conectar bancos, montar objetivos, metas e hábitos e organizar categorias e caixas.
 4. Se a conta estiver vazia (sem contas ou lançamentos), sugira começar por `contas-e-open-finance`.
 
+## Agentes
+
+Prepare uma simulação de agente para as pessoas da sua conta. A prévia, quando disponível, não envia mensagens nem altera dados. Para criar, editar ou ativar o agente, confirme o plano na Central da Rica. Use a skill `agentes`. Se a sessão não oferecer `montar-agente-rica`, entregue o pedido em texto para a Central e informe que a simulação não foi executada.
+
 ## Se as ferramentas da Rica não aparecerem
 
 Sem `minha-sessao-rica` disponível, a conexão ainda não foi autorizada. Os dados da Rica só vêm pelo conector: não abra a Rica no navegador nem tente ler as telas para responder.

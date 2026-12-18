@@ -10,6 +10,7 @@ As análises do plugin Rica têm finalidade informativa e não constituem aconse
 
 - **Conector Rica** com as consultas e alterações da sua conta.
 - **Skills** com os roteiros mais comuns:
+  - `agentes` — Prepare uma simulação de agente para as pessoas da sua conta.
   - `primeiros-passos`: conectar, conferir a conta e resolver erros;
   - `para-onde-foi-o-dinheiro`: gastos por categoria e por mês, metas e patrimônio;
   - `registrar-lancamentos`: registrar, corrigir e remover lançamentos, parcelados e recorrentes;
@@ -29,8 +30,13 @@ O pacote contém instruções em texto e um conector remoto operado pela Social 
 
 O consentimento de Open Finance é dado no próprio banco. A Rica usa os dados de cadastro para iniciar a autorização na B3. O conector não faz PIX nem compra ou vende investimentos. O relatório Serasa é um serviço pago. A Rica usa o CPF já cadastrado e só solicita o relatório e cobra o cartão salvo depois de mostrar a prévia e receber confirmação explícita.
 
+## Agentes
+
+Prepare uma simulação de agente para as pessoas da sua conta. A prévia, quando disponível, não envia mensagens nem altera dados. Para criar, editar ou ativar o agente, confirme o plano na Central da Rica. Se a ferramenta estiver indisponível, peça o texto para levar à Central.
+
 ## Experimente na conversa
 
+- Simule para mim um agente que pergunte pelo WhatsApp o que comprei quando aparecer Pix no nome do lançamento e reavalie a categoria com a resposta.
 - Quanto gastei com restaurantes nos últimos três meses?
 - Como estão meus objetivos e metas neste mês?
 - Quero registrar uma despesa de farmácia. Mostre os dados antes de gravar.

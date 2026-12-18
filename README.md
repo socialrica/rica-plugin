@@ -6,6 +6,12 @@ O [README do pacote](plugins/rica) descreve o acesso aos dados e traz exemplos p
 
 Planejadores financeiros têm um plugin próprio, a [Rica Pro](https://github.com/socialrica/rica-pro-plugin).
 
+## Agentes
+
+Prepare uma simulação de agente para as pessoas da sua conta. A prévia, quando disponível, não envia mensagens nem altera dados. Para criar, editar ou ativar o agente, confirme o plano na Central da Rica. [Confira o passo a passo](https://base.rica.com.br/agentes/).
+
+> Simule para mim um agente que pergunte pelo WhatsApp o que comprei quando aparecer Pix no nome do lançamento e reavalie a categoria com a resposta.
+
 ## Instalar no Claude Code
 
 ```text
