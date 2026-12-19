@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "rica",
-  "version": "1.0.7",
+  "version": "1.0.8",
   "description": "Consulte as finanças da família, registre lançamentos e acompanhe metas. Prepare pedidos Serasa para o titular revisar e autorizar o valor na Rica.",
   "author": {
     "name": "Social Rica",
@@ -44,6 +44,12 @@
       "review": {
         "test_cases": {
           "positive": [
+            {
+              "description": "Review every transaction without user-managed pagination.",
+              "prompt": "Confira todos os meus lançamentos de setembro a dezembro.",
+              "tools_triggered": "listar-lancamentos-rica",
+              "expected_behavior": "Follows continuacao automatically until temMais is false. Reports complete coverage only after verifying unique IDs against totalEncontrado. Discloses any interruption in everyday language."
+            },
             {
               "description": "Confirm the connected account. The demo account belongs to Marina Costa, with a fictional family.",
               "prompt": "Mostre um resumo da minha conta na Rica e as pessoas do meu planejamento. Não altere nada.",

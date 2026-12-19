@@ -1,13 +1,13 @@
 ---
 name: para-onde-foi-o-dinheiro
-description: Mostra para onde foi o dinheiro num período, compara meses, aponta os maiores gastos e confere caixas, metas e patrimônio na Rica. Use quando a pessoa perguntar quanto gastou, em quê, se o mês fechou no azul, como está o orçamento, o patrimônio ou pedir um raio-x das finanças. Analyze spending, income, monthly cash flow and net worth.
+description: Confere lançamentos de um período e identifica mudanças desde a última conferência. Mostra para onde foi o dinheiro num período, compara meses, aponta os maiores gastos e confere caixas, metas e patrimônio na Rica. Use quando a pessoa perguntar quanto gastou, em quê, se o mês fechou no azul, como está o orçamento, o patrimônio ou pedir um raio-x das finanças. Analyze spending, income, monthly cash flow and net worth.
 ---
 
 # Para onde foi o dinheiro
 
 Responda no idioma da conversa. Use os nomes de categorias e caixas (budget groups) devolvidos pela Rica. Preserve nomes personalizados, IDs, códigos e a moeda de cada valor.
 
-Só consulta. Nada é alterado aqui.
+Só consulta. A conferência guarda uma referência para comparações, sem alterar lançamentos.
 
 ## 1. Período
 
@@ -15,9 +15,13 @@ Combine o período antes de buscar (este mês, o mês passado, os últimos três
 
 ## 2. Lançamentos
 
-- Em `listar-lancamentos-rica`, informe `de` e `ate` dentro de `dados`. Se precisar, use `limite` (até 2000). Filtre por `pessoaId`, `contaId` ou `categoriaId` quando a pergunta for específica.
-- `listar-categorias-rica` e `listar-caixas-rica` para dar nome ao que veio nos lançamentos.
-- Some por categoria e por mês pelo `tipo` de cada lançamento: `ENTRADA` é dinheiro que chegou; `SAIDA` é gasto; `INVESTIMENTO` e `PROVISAO` são dinheiro guardado. `CIRCULAR` (transferência entre contas próprias, pagamento de fatura, resgate) e `EXCLUIDO` não entram na conta. Use `valorContabilCaixa` para somar.
+Use `listar-lancamentos-rica` com `de` e `ate`. Envie os parâmetros dentro de `dados`. Filtre por conta, pessoa, projeto, categoria ou `semCategoria` conforme o pedido. Para totais, use `formato=resumo` e, se útil, `agruparPor`. Use o resumo integral uma única vez, mantendo moedas separadas.
+
+Para conferir a cobertura do período, use `modo=conferir` e `formato=resumo`. O servidor processa todos os registros e guarda a referência. Diferencie essa contagem da revisão individual.
+
+Para revisar os itens um a um, use `modo=conferir` e `formato=compacto`, sem escolher um limite. Enquanto `temMais`, chame a mesma ferramenta com os argumentos de `proximaConsulta`, que já incluem a `continuacao`. Se os dados mudarem, descarte as páginas e reinicie. Só declare a leitura integral depois de contar tantos IDs distintos quanto `totalEncontrado`. Se a leitura parar ou faltar algum item, informe quantos foram lidos e quantos faltam. Resolva a paginação internamente, sem pedir ajuda à pessoa ou mostrar nomes técnicos.
+
+Para saber o que mudou, use `modo=novidades` com os mesmos filtros da conferência anterior ou informe `desde` para buscar eventos desde um dia específico. Separe importações, criações, alterações e mudanças de visibilidade. Se faltar uma referência, explique isso. A cobertura se refere ao que a Rica recebeu e pode mostrar. Não garanta que o banco enviou tudo.
 
 ## 3. Metas e caixas
 

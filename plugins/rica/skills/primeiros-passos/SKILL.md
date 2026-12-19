@@ -56,3 +56,7 @@ Não trate uma proposta como compra concluída. Se as condições mudarem, solic
 | Outras mensagens da Rica | Mostre a mensagem como veio. Se repetir, indique o WhatsApp oficial disponível na área de ajuda da Rica. |
 
 Pelo conector não dá para fazer PIX, pagamentos, compras ou vendas de investimentos, nem enviar mensagens livres. As metas podem programar avisos por push, WhatsApp ou e-mail. Lembretes gerais e resumos por e-mail ficam na conversa da Rica no WhatsApp.
+
+## Conferência de lançamentos
+
+Use o resumo do período para totais. Para conferir a cobertura, use `modo=conferir` e `formato=resumo`. Para revisar cada item, use `formato=compacto` e siga `proximaConsulta` automaticamente enquanto `temMais`. Confira os IDs distintos com `totalEncontrado` e informe qualquer leitura incompleta. Para mudanças, use `modo=novidades`. Não peça à pessoa que controle páginas.

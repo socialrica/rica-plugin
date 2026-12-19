@@ -6,6 +6,12 @@ O [README do pacote](plugins/rica) descreve o acesso aos dados e traz exemplos p
 
 Planejadores financeiros têm um plugin próprio, a [Rica Pro](https://github.com/socialrica/rica-pro-plugin).
 
+## Conferir lançamentos
+
+> Confira todos os meus lançamentos de setembro a dezembro.
+
+A Rica calcula os totais do período e orienta o assistente a buscar os detalhes restantes automaticamente. Se a leitura parar, o assistente deve informar o que ficou pendente. Depois, peça “O que mudou desde a última conferência desse período?”. A comparação usa os mesmos filtros no mesmo aplicativo por até 90 dias.
+
 ## Antes de conectar
 
 Consulte gastos, conecte bancos e simule agentes. Crie, edite e remova registros do planejamento. As chamadas de alteração gravam na hora. Metas podem programar mensagens. O pedido Serasa fica pendente. Só o titular pode autorizar o valor na sessão autenticada da Rica. Consulte os [efeitos e as instruções de autorização](plugins/rica/README.md).

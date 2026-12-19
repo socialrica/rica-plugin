@@ -44,3 +44,7 @@ Para medir o uso de uma categoria, consulte `listar-lancamentos-rica` com `categ
 ## Erros
 
 `limite_taxonomia_excedido`, `limite_caracteres_conceito_excedido`, `nome_duplicado` e `referencia_fora_escopo` não gravam parte da mudança. Explique a causa, consulte de novo e só então repita.
+
+## Conferência de lançamentos
+
+Use o resumo do período para totais. Para conferir a cobertura, use `modo=conferir` e `formato=resumo`. Para revisar cada item, use `formato=compacto` e siga `proximaConsulta` automaticamente enquanto `temMais`. Confira os IDs distintos com `totalEncontrado` e informe qualquer leitura incompleta. Para mudanças, use `modo=novidades`. Não peça à pessoa que controle páginas.

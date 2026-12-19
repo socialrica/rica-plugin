@@ -6,6 +6,12 @@ As análises do plugin Rica têm finalidade informativa e não constituem aconse
 
 É preciso ter uma conta da Rica com plano ativo. Cada pessoa entra com a própria conta e vê só os próprios dados.
 
+## Conferir lançamentos
+
+> Confira todos os meus lançamentos de setembro a dezembro.
+
+A Rica calcula os totais do período e orienta o assistente a buscar os detalhes restantes automaticamente. Se a leitura parar, o assistente deve informar o que ficou pendente. Depois, peça “O que mudou desde a última conferência desse período?”. A comparação usa os mesmos filtros no mesmo aplicativo por até 90 dias.
+
 ## O que vem no plugin
 
 - **Conector Rica** com as consultas e alterações da sua conta.

@@ -42,3 +42,7 @@ Mostre qual lançamento sai e peça confirmação. Só então chame `remover-lan
 ## Conferir
 
 O lançamento aparece no app da Rica na hora, com origem "Rica MCP" no histórico. Se o lançamento conta para uma meta com notificações de andamento, a Rica avisa a pessoa por conta própria.
+
+## Conferência de lançamentos
+
+Use o resumo do período para totais. Para conferir a cobertura, use `modo=conferir` e `formato=resumo`. Para revisar cada item, use `formato=compacto` e siga `proximaConsulta` automaticamente enquanto `temMais`. Confira os IDs distintos com `totalEncontrado` e informe qualquer leitura incompleta. Para mudanças, use `modo=novidades`. Não peça à pessoa que controle páginas.
