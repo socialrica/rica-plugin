@@ -38,7 +38,7 @@ O consentimento de Open Finance é dado no próprio banco. A Rica usa os dados d
 
 ## Alterações e mensagens
 
-O conector pode criar, editar e excluir registros do planejamento, como lançamentos, contas, cartões, projetos, investimentos, objetivos, metas, categorias e caixas. A criação de lançamentos pode acionar agentes configurados. Metas podem programar avisos por push, WhatsApp ou e-mail. É possível alterar o nome de usuário e iniciar autorizações de Open Finance e B3.
+O conector pode criar, editar e excluir registros do planejamento, como lançamentos, contas, cartões, projetos, investimentos, objetivos, metas, categorias e caixas. A criação de lançamentos pode acionar agentes configurados. Metas podem programar avisos por push, WhatsApp ou e-mail. É possível alterar a Tag Rica e iniciar autorizações de Open Finance e B3.
 
 As chamadas de gravação têm efeito imediato. Mostre o item e as consequências e aguarde o sim explícito da pessoa antes de chamar. Só envie `confirmar=true` depois dessa resposta. A confirmação dessas mudanças ocorre na conversa. O servidor não verifica uma aprovação separada para as exclusões pessoais.
 
