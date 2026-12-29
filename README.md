@@ -79,3 +79,7 @@ O conector personalizado usa o [servidor MCP da Rica](https://mcp.rica.com.br/mc
 ## Licença
 
 MIT. O serviço Rica e a marca Rica não estão cobertos por ela.
+
+## Clubes e missões
+
+Use a skill `clubes-e-missoes` para criar um clube, resolver convidados, preparar tarefas e publicar uma missão em um clube da própria pessoa. Escolha Conquista para que todos que concluam vençam ou Ranking para classificar por pontos com empates. A checagem é automática e cada adesão é individual.

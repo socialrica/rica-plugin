@@ -11,7 +11,7 @@
     {
       "name": "rica",
       "source": "./plugins/rica",
-      "description": "Consulte as finanças da família, registre lançamentos e acompanhe metas. Prepare pedidos Serasa para o titular revisar e autorizar o valor na Rica.",
+      "description": "Organize as finanças e crie clubes, missões em Conquista ou Ranking e tarefas. Prepare pedidos Serasa para o titular revisar e autorizar o valor na Rica.",
       "category": "productivity"
     }
   ]

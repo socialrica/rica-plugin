@@ -1,7 +1,7 @@
 {
   "name": "rica",
-  "version": "1.0.9",
-  "description": "Consulte as finanças da família, registre lançamentos e acompanhe metas. Prepare pedidos Serasa para o titular revisar e autorizar o valor na Rica.",
+  "version": "1.0.11",
+  "description": "Organize as finanças e crie clubes, missões em Conquista ou Ranking e tarefas. Prepare pedidos Serasa para o titular revisar e autorizar o valor na Rica.",
   "author": {
     "name": "Social Rica",
     "email": "contato@socialrica.com.br",
@@ -28,7 +28,7 @@
   "interface": {
     "displayName": "Rica",
     "shortDescription": "Suas finanças organizadas",
-    "longDescription": "Consulte gastos, conecte bancos e simule agentes. Crie, edite e remova registros do planejamento. As chamadas de alteração gravam na hora. Metas podem programar mensagens. O pedido Serasa fica pendente. Só o titular pode autorizar o valor na sessão autenticada da Rica.",
+    "longDescription": "Crie clubes e missões em Conquista ou Ranking, com tarefas de pontos fixos ou variáveis. Consulte gastos, conecte bancos e simule agentes. Crie, edite e remova registros do planejamento. As chamadas de alteração gravam na hora. Metas podem programar mensagens. O pedido Serasa fica pendente. Só o titular pode autorizar o valor na sessão autenticada da Rica.",
     "developerName": "Social Rica",
     "category": "Finance",
     "capabilities": [

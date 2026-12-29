@@ -11,22 +11,18 @@ A Rica segue a cadeia **objetivo → realização (resultado e processo) → met
 
 ## Consultar
 
-- `listar-objetivos-rica`: cada objetivo traz `financeiro: true` (valores, caixas, ciclos) ou `false` (hábito: saúde, estudo, rotina);
-- `listar-metas-rica`: valor ou vezes por ciclo, andamento do ciclo atual, avisos e notificações;
-- `listar-objetivos-nao-financeiros-rica`: hábitos com nota de 0 a 5, ciclo atual, hoje e sequência;
-- `listar-ciclos-rica`, `obter-evolucao-rica` e `listar-conquistas-rica`: histórico dos objetivos financeiros.
+- `listar-objetivos-rica` reúne realizações e processos de cada objetivo.
+- `listar-metas-rica` traz as metas de dinheiro e de comportamento do mesmo processo.
+- `listar-habitos-rica` mostra o acompanhamento, as regras e as marcações das metas comportamentais e das conquistas manuais.
+- `listar-ciclos-rica`, `obter-evolucao-rica` e `listar-conquistas-rica` mostram o histórico financeiro.
 
-Ao contar como está indo, fale do que foi feito e do que falta no ciclo, com números.
+## Criar um plano
 
-## Criar
+Pergunte o que a pessoa quer e até quando. Não pergunte o tipo do objetivo. Proponha um plano que possa combinar dinheiro e hábitos e confirme o resumo antes de gravar.
 
-Conduza como conversa, uma pergunta por vez: o que a pessoa quer, até quando, quanto ou quantas vezes, e para quem (`listar-pessoas-rica`). Para meta financeira, veja as caixas com `listar-caixas-rica`; o dinheiro da meta conta pelas categorias da caixa.
-
-Mostre a cadeia inteira antes de gravar:
-
-1. `criar-objetivo-rica`: nome e pessoas. `financeiro` é definido aqui e não muda depois;
-2. `criar-realizacao-objetivo-rica`: o resultado (por exemplo, juntar doze mil reais até dezembro) e o processo (guardar mil reais por mês ou treinar 3 vezes por semana);
-3. `criar-meta-rica`: financeira com processo, nome, valor, caixas e projetos (`projetosIds: []` vale para todos); hábito com processo, nome e vezes por ciclo.
+1. Use `criar-objetivo-rica` com nome e pessoas.
+2. Use `criar-realizacao-objetivo-rica` com resultado e processo. No resultado, use `conquista=true` para uma conquista manual única ou recorrente sem valor.
+3. Use `criar-meta-rica` com processoId, nome, datas, peso e avisos. Para dinheiro, inclua valor, caixas e projetos. Para hábitos, inclua regra com medida feito, vezes, dias, duracao em minutos ou quantidade com unidade. Use minimo, maximo ou ambos e, se aplicável, minutosPorSessao, horaInicio, horaFim e tolerancia. A hora da ação é independente do lembrete.
 
 Para metas financeiras, use `listar-lancamentos-rica` para comparar o valor escolhido pela pessoa com a diferença entre as entradas e as saídas registradas em cada um dos últimos meses. Mostre os valores lado a lado e confirme com a pessoa o valor que ela quer cadastrar.
 
@@ -40,6 +36,8 @@ Frequências: diária, semanal, quinzenal, mensal, bimestral, trimestral, semest
 Os avisos ficam sempre na meta, nunca no objetivo. Proponha um aviso simples ao criar a meta e pergunte se a pessoa quer.
 
 ## Marcar hábito
+
+Para sessões, envie em `sessoes` a lista completa do dia com hora, minutos e quantidade aplicáveis. Preserve as anteriores ao acrescentar uma sessão. Não deduza horários nem durações. Sem registro, o progresso é desconhecido. Para uma conquista manual, use resultadoId no lugar de metaId.
 
 Quando a pessoa disser que fez (ou não fez), use `marcar-objetivo-rica` na meta do hábito: quantidade 1 ou mais é "fiz" (o total do dia), 0 é "não fiz". Confirme a meta antes se houver mais de uma parecida, e responda com o andamento do ciclo.
 
@@ -65,3 +63,7 @@ Mostre o destinatário, o canal, os dias, o horário e a orientação. Os avisos
 ## Conferência de lançamentos
 
 Use o resumo do período para totais. Para conferir a cobertura, use `modo=conferir` e `formato=resumo`. Para revisar cada item, use `formato=compacto` e siga `proximaConsulta` automaticamente enquanto `temMais`. Confira os IDs distintos com `totalEncontrado` e informe qualquer leitura incompleta. Para mudanças, use `modo=novidades`. Não peça à pessoa que controle páginas.
+
+## Pontos pessoais
+
+No fechamento dos ciclos, cada pessoa recebe até 100 pontos por dia. Os projetos indicam os responsáveis da meta financeira. Quando a meta é compartilhada, a nota é a mesma e o peso se divide entre os titulares distintos. A estrutura soma os resultados e mantém o histórico anterior separado. O ranking geral considera somente os pontos pessoais de quem entrou no clube. A consultoria não administra os clubes dos clientes.
