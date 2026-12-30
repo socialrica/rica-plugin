@@ -1,19 +1,23 @@
 {
   "name": "rica",
   "displayName": "Rica",
-  "version": "1.0.13",
-  "description": "Organize as finanças e crie clubes, missões em Conquista ou Ranking e tarefas. Prepare pedidos Serasa para o titular revisar e autorizar o valor na Rica.",
+  "version": "1.0.14",
+  "description": "Planejamento financeiro e organização financeira pessoal. Acompanhe seus gastos, monte seu orçamento e defina metas com a Rica.",
   "author": {
     "name": "Social Rica",
     "url": "https://rica.com.br"
   },
   "homepage": "https://base.rica.com.br/plataforma/mcp",
+  "documentationUrl": "https://base.rica.com.br/plataforma/mcp",
+  "supportUrl": "https://base.rica.com.br/ajuda",
   "privacyPolicyUrl": "https://socialrica.com.br/politicadeprivacidade",
+  "termsOfServiceUrl": "https://socialrica.com.br/termosdeuso",
   "repository": "https://github.com/socialrica/rica-plugin",
   "license": "MIT",
   "keywords": [
     "rica",
     "finanças pessoais",
+    "planejamento financeiro",
     "organização financeira",
     "open finance",
     "orçamento",
