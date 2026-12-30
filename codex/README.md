@@ -68,3 +68,11 @@ Os arquivos deste plugin são distribuídos sob a licença MIT. O serviço Rica 
 ## Clubes e missões
 
 Use a skill `clubes-e-missoes` para criar um clube, resolver convidados, preparar tarefas e publicar uma missão em um clube da própria pessoa. Escolha Conquista para que todos que concluam vençam ou Ranking para classificar por pontos com empates. A checagem é automática e cada adesão é individual.
+
+## Programação por fase
+
+Use `listar-metas-rica` para consultar o planejamento da estrutura pessoal autenticada. Em `programacaoFases`, localize a fase pelo nome e pelas datas. Se houver ambiguidade, peça a fase desejada. Relacione cada `metaId` à lista de metas. Apresente o nome, a quantidade de ciclos e o `valorProgramado` na moeda da estrutura, uma vez por meta. Não multiplique o valor pela quantidade de ciclos. A lista inclui metas manuais e metas que começaram em outra fase.
+
+O período inclui as duas datas e considera o início de cada ciclo. O limite gravado substitui a previsão do mesmo dia. O valor realizado, o saldo transferido e o limite efetivo são outras medidas. Use `faseId`, `processoId` e `receitaId` da meta para explicar a origem, sem exibir IDs. Uma origem ausente não exclui a meta. Se a fase estiver ausente, informe que a programação não está disponível nessa consulta.
+
+Para fechar o orçamento, oriente a pessoa a conferir a prévia em Perfil → Orçamento → Programação na Rica. A distribuição pode completar saídas mesmo sem processos. Preserve as metas manuais. Não simule o fechamento criando metas uma a uma. Rascunhos pessoais de marcos ficam privados.
